@@ -20,6 +20,8 @@ const Navbar = () => {
      window.addEventListener('scroll',handleScroll);
      return()=> window.removeEventListener('scroll',handleScroll)
   }, []);
+
+  
   return (
     <header className={`bg-white fixed top-0 left-0 right-0 z-50 shadow-lg  ${isScrolled ? 'drop-shadow-[0_4px_25px_rgba(0,0,0,0.08)]' : ''}`}>
       <nav className='max-w-[1400px]mx-auto px-10 md:h-[14vh] h-[12vh] flex justify-between items-center  bg-white-300'>
